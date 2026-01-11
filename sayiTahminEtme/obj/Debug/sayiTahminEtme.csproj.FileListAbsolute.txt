@@ -1,0 +1,7 @@
+C:\Users\fey_b\source\repos\sayiTahminEtme\sayiTahminEtme\bin\Debug\sayiTahminEtme.exe.config
+C:\Users\fey_b\source\repos\sayiTahminEtme\sayiTahminEtme\bin\Debug\sayiTahminEtme.exe
+C:\Users\fey_b\source\repos\sayiTahminEtme\sayiTahminEtme\bin\Debug\sayiTahminEtme.pdb
+C:\Users\fey_b\source\repos\sayiTahminEtme\sayiTahminEtme\obj\Debug\sayiTahminEtme.csproj.AssemblyReference.cache
+C:\Users\fey_b\source\repos\sayiTahminEtme\sayiTahminEtme\obj\Debug\sayiTahminEtme.csproj.CoreCompileInputs.cache
+C:\Users\fey_b\source\repos\sayiTahminEtme\sayiTahminEtme\obj\Debug\sayiTahminEtme.exe
+C:\Users\fey_b\source\repos\sayiTahminEtme\sayiTahminEtme\obj\Debug\sayiTahminEtme.pdb
